@@ -1,5 +1,7 @@
 function firstWord(s) {
- str = s.trimStart();
+	if (!s) return "";
+
+ str = s.trim();
 
   const index = s.indexOf(" ");
 
